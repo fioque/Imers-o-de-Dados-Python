@@ -52,13 +52,14 @@ Este projeto foi desenvolvido para:
 
 ## 📂 Estrutura do Projeto
 
+```
 📁 dashboard-salarios-dados
 
 ├── app.py
 ├── Imersão-de-Dados-Final.csv
 ├── README.md
 ├── requirements.txt
-
+```
 ---------------------------------------------------------------
 
 ## 📊 Funcionalidades
