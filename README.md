@@ -11,12 +11,19 @@ Este dashboard permite explorar informações salariais da área de dados de for
 O sistema apresenta:
 
 📅 Filtros dinâmicos por ano
+
 👨‍💼 Filtros por senioridade
+
 📄 Tipo de contrato
+
 🏢 Tamanho da empresa
+
 📊 Métricas principais (KPIs)
+
 📈 Gráficos interativos
+
 🌍 Análise geográfica de salários
+
 📋 Tabela detalhada com os dados filtrados
 
 ---------------------------------------------------------------
