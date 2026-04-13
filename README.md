@@ -99,7 +99,7 @@ O dashboard apresenta automaticamente:
 ## ▶️ Como executar o projeto
 
 1️⃣ Clonar o repositório
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/fioque/Imers-o-de-Dados-Python.git
 
 2️⃣ Instalar as dependências
 pip install streamlit pandas plotly
